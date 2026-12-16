@@ -1,0 +1,22 @@
+{
+  "list": {
+    "title": "내 예약",
+    "empty": "다가오는 예약이 없어요",
+    "badge_cancelable": "취소 가능",
+    "cancel_button": "취소하기"
+  },
+  "cancel": {
+    "button": "예약 취소",
+    "notice": "진료 24시간 전까지 취소할 수 있어요",
+    "blocked": "진료 24시간 이내에는 앱에서 취소할 수 없어요. 병원에 전화해 주세요.",
+    "deadline_left": "취소 마감까지 {hours}시간 남았어요",
+    "confirm_title": "정말 취소할까요?",
+    "confirm_yes": "취소할게요",
+    "confirm_no": "아니요",
+    "done": "예약을 취소했어요"
+  },
+  "faq": {
+    "cancel_title": "예약은 언제까지 취소할 수 있나요?",
+    "cancel": "취소는 진료 하루 전까지 앱에서 할 수 있어요. 그 뒤에는 병원으로 전화해 주세요."
+  }
+}
