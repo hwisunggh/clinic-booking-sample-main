@@ -9,16 +9,13 @@ export function MyBookings({ bookings, now }) {
     return { empty: true, message: t("list.empty") };
   }
 
-  const cards = bookings.map((booking) => {
-    const cancelable = canCancel(booking.visitAt, now);
-    return {
-      id: booking.id,
-      title: booking.hospital,
-      subtitle: booking.visitAtText,
-      badge: cancelable ? t("list.badge_cancelable") : null,
-      action: t(cancelable ? "list.cancel_button" : "list.detail"),
-    };
-  });
+  const cards = bookings.map((booking) => ({
+    id: booking.id,
+    title: booking.hospital,
+    subtitle: booking.visitAtText,
+    badge: canCancel(booking.visitAt, now) ? t("list.badge_cancelable") : null,
+    action: t("list.cancel_button"),
+  }));
 
   return { empty: false, cards };
 }
